@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Filtro de Armas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Armas de fantasía</h1>
+    <div class="filters">
+        <div class="" id="weapon-type-filter">
+            <h3>Tipo</h3>
+            <div class="chips" data-filter="weapon-type">
+                <div class="chip" data-value="disparo">Disparo</div>
+                <div class="chip" data-value="cortante">Cortante</div>
+                <div class="chip" data-value="contundente">Contundente</div>
+                <div class="chip" data-value="laser">Láser</div>
+            </div>
+        </div>
+        <div id="magic-type-filter">
+            <h3>Magia</h3>
+            <div class="chips" data-filter="magic-type">
+                <div class="chip" data-value="fuego">Fuego</div>
+                <div class="chip" data-value="agua">Agua</div>
+                <div class="chip" data-value="aire">Aire</div>
+                <div class="chip" data-value="hielo">Hielo</div>
+                <div class="chip" data-value="tierra">Tierra</div>
+                <div class="chip" data-value="trueno">Trueno</div>
+                <div class="chip" data-value="luz">Luz</div>
+                <div class="chip" data-value="oscuridad">Oscuridad</div>
+            </div>
+        </div>
+    </div>
+
+    <ul class="weapon-list" id="weapon-list"></ul>
+    <div class="no-results" id="no-results" style="display:none;">No se encontraron armas con esos filtros.</div>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
